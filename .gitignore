@@ -1,0 +1,8 @@
+@"
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+logs/
+"@ | Set-Content -Encoding utf8 .gitignore

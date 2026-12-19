@@ -1,0 +1,42 @@
+{
+  "printers": [
+    {
+      "id": "A1-01",
+      "name": "Bambu A1 #1",
+      "ip": "192.168.0.101",
+      "serial": "",
+      "access_code": ""
+    },
+    {
+      "id": "A1-02",
+      "name": "Bambu A1 #2",
+      "ip": "192.168.0.102",
+      "serial": "",
+      "access_code": ""
+    },
+    {
+      "id": "A1-03",
+      "name": "Bambu A1 #3",
+      "ip": "192.168.0.103",
+      "serial": "",
+      "access_code": ""
+    },
+    {
+      "id": "A1-04",
+      "name": "Bambu A1 #4",
+      "ip": "192.168.0.104",
+      "serial": "",
+      "access_code": ""
+    },
+    {
+      "id": "A1-05",
+      "name": "Bambu A1 #5",
+      "ip": "192.168.0.105",
+      "serial": "",
+      "access_code": ""
+    }
+  ],
+  "refresh_interval": 10,
+  "bambu_studio_path": "",
+  "mock_mode": false
+}
