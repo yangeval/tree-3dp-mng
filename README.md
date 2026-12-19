@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Bambu Printer Manager (Prototype)
 
 여러 대의 PC와 Bambu Lab A1 5대를 사용하는 공용 공간용 서버리스 프린터 상태 확인 프로토타입입니다.
@@ -21,3 +22,6 @@
 4. `연결 테스트` 버튼을 눌러 MQTT over TLS 접속 및 상태 수신 여부를 확인합니다.
 5. `저장` 후 메인 화면에서 자동 갱신 및 `Bambu Studio 실행` 동작을 확인합니다.
 6. 문제가 발생하면 `로그 폴더` 버튼을 눌러 `logs/app.log` 내용을 확인합니다.
+=======
+# tree-3dp-mng
+>>>>>>> 79cf23b7e68a0a8e9d84b827cf696245b508456b
